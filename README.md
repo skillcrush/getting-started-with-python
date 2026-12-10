@@ -10,7 +10,7 @@ On Windows:
 
 If you already have Python installed, check to be sure it’s Python 3.8 or up. 
 
-To install Python, first click on the most recent version under “Stable Releases” for your operating system, here for Windows and here for Mac, then scroll down to click the install version for your operating system.
+To install Python, first click on the most recent version under “Stable Releases” for your operating system, [here for Windows](https://www.python.org/downloads/windows/) and [here for Mac](https://www.python.org/downloads/macos/), then scroll down to click the install version for your operating system.
 
 # Setting up to run scripts to work with Python.
 
