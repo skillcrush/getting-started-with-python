@@ -8,9 +8,9 @@ On a Mac:
 On Windows:
 `python --version`
 
-If you already have Python installed, check to be sure it’s Python 3.8 or up. (For example, 3.11 is great!) We suggest waiting on 3.12 to give any dependencies time to be updated.
+If you already have Python installed, check to be sure it’s Python 3.8 or up. 
 
-If you are using a Windows machine, it is possible that you don’t have Python installed. You’ll need to pause here for a moment and proceed to install it. See this document for more [information](https://docs.google.com/document/d/14diNu_g6uhouBscRt8zIezolANTRQA6HobKRP4Lgu5Q/copy).
+To install Python, first click on the most recent version under “Stable Releases” for your operating system, here for Windows and here for Mac, then scroll down to click the install version for your operating system.
 
 # Setting up to run scripts to work with Python.
 
