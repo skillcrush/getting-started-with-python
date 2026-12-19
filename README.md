@@ -8,7 +8,7 @@ On a Mac:
 On Windows:
 `python --version`
 
-If you already have Python installed, check to be sure it’s Python 3.8 or up. 
+These projects can be run on any currently supported release of Python. 
 
 To install Python, first click on the most recent version under “Stable Releases” for your operating system, [here for Windows](https://www.python.org/downloads/windows/) and [here for Mac](https://www.python.org/downloads/macos/), then scroll down to click the install version for your operating system.
 
